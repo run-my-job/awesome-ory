@@ -8,7 +8,7 @@ on:
 jobs:
   misspell:
     name: markdown spellcheck
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: Check out code.
         uses: actions/checkout@v1
